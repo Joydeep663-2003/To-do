@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Environment (secrets)
+.env
+.env.local
+.env.*.local
+backend/.env
+socket-server/.env
+
+# Strapi
+backend/.tmp/
+backend/.cache/
+backend/build/
+backend/dist/
+backend/exports/
+backend/.strapi/
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Misc
+*.tsbuildinfo
